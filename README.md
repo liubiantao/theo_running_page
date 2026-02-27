@@ -233,10 +233,7 @@ Open your browser and visit localhost:80
 > If you use English please change `IS_CHINESE = false` in `src/utils/const.ts` <br>
 > Suggested changes to your own [Mapbox token](https://www.mapbox.com/)
 
-```typescript
-const MAPBOX_TOKEN =
-  'pk.eyJ1IjoieWlob25nMDYxOCIsImEiOiJja2J3M28xbG4wYzl0MzJxZm0ya2Fua2p2In0.PNKfkeQwYuyGOTT_x9BJ4Q';
-```
+
 
 ## Change Default Map Tile Style
 
